@@ -1,3 +1,5 @@
+VIDEO PRESENTASI : https://drive.google.com/file/d/1xoCL3MUeB823Eqp-ADqOXhWzGukmRenC/view?usp=drivesdk
+
 MINI PROJECT MATA KULIAH PEMROGRAMAN : KALKULATOR PENGGUNAAN LISTRIK
 
 Identitas kelompok
